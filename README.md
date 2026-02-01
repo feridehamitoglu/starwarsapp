@@ -1,16 +1,54 @@
-# React + Vite
+# ⭐ Star Wars Starships App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bu proje, **Star Wars evrenindeki uzay gemilerini** listeleyen ve detaylarını gösteren bir **React** uygulamasıdır.  
+Veriler, açık kaynak **SWAPI (Star Wars API)** üzerinden çekilmektedir.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Özellikler
 
-## React Compiler
+- 🛸 Star Wars uzay gemilerini listeleme  
+- 🔍 İsim veya model ile arama (debounce ile)  
+- ➕ Sayfalı yapı (Load More)  
+- 📄 Detay sayfası (React Router)  
+- ⏳ Yüklenme durumları  
+- 🔙 Detay sayfasından geri dönüş  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧰 Kullanılan Teknolojiler
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React**
+- **React Router DOM**
+- **Axios**
+- **SWAPI (https://swapi.dev)**
+- **CSS**
+
+---
+
+## 📸 Uygulama Yapısı
+
+### Ana Sayfa
+- Uzay gemileri kart yapısında listelenir
+- Arama input’u ile filtreleme yapılabilir
+- `Load More` butonu ile yeni sayfalar yüklenir
+
+### Detay Sayfası
+- Seçilen uzay gemisinin:
+  - Model
+  - Hyperdrive Rating
+  - Passenger
+  - Speed
+  - Manufacturer
+  - Crew
+  - Cargo Capacity  
+  bilgileri gösterilir
+
+---
+
+## 🧠 Önemli Noktalar
+
+- API çağrıları **Axios** ile yapılmıştır
+- Arama işlemi **debounce** ile optimize edilmiştir
+- Route yapısı:
+  ```txt
