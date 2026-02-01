@@ -68,9 +68,8 @@ body {
 /* KART GRID YAPISI */
 .ship-grid {
   display: grid;
-  /* Satırda tam 4 kart olması için repeat(4, 1fr) kullanıyoruz */
   grid-template-columns: repeat(4, 1fr); 
-  gap: 20px; /* Kartlar arasındaki boşluk */
+  gap: 20px;
   margin-top: 30px;
 }
 
@@ -78,17 +77,17 @@ body {
 .ship-card {
   background: linear-gradient(180deg, #1e2227 0%, #0c0e10 100%);
   border-radius: 20px;
-  padding: 15px; /* Kart iç boşluğunu biraz daralttık 4'lü dizilim için */
+  padding: 15px; 
   border: 1px solid #333;
   transition: all 0.3s ease;
   text-align: center;
   display: flex;
   flex-direction: column;
-  justify-content: space-between; /* İçerikleri kartın içine dengeli dağıtır */
-  min-height: 380px; /* Kartların boyunu eşitlemek için */
+  justify-content: space-between; 
+  min-height: 380px; 
 }
 
-/* Mobil uyum: Ekran küçüldüğünde kartlar 2'şerli veya 1'erli olsun */
+
 @media (max-width: 1024px) {
   .ship-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -110,9 +109,9 @@ body {
 /* RESİM BOYUTU ÇÖZÜMÜ */
 .ship-image-container {
   width: 100%;
-  height: 160px; /* Sabit yükseklik, resim ne kadar büyük olursa olsun bu alanı aşamaz */
+  height: 160px; 
   border-radius: 12px;
-  overflow: hidden; /* Dışarı taşan kısımları gizler */
+  overflow: hidden; 
   background: #000;
   margin-bottom: 15px;
 }
@@ -120,7 +119,7 @@ body {
 .ship-image {
   width: 100%;
   height: 100%;
-  object-fit: cover; /* Resmi kutuya sığdırır, boşluk bırakmaz ve oranını bozmaz */
+  object-fit: cover;
   display: block;
 }
 
@@ -166,7 +165,7 @@ body {
   color: #000;
 }
 
-/* DETAY SAYFASI ÖZEL (Görseldeki Beyaz Kart) */
+
 .detail-view {
   display: flex;
   flex-direction: column;
@@ -174,8 +173,8 @@ body {
 }
 
 .detail-card {
-  background: #fff; /* Görseldeki gibi beyaz zemin istersen #fff, karanlık istersen #1a1a1a */
-  color: #000;      /* Beyaz zeminde siyah yazı */
+  background: #fff; 
+  color: #000;      
   border: 4px solid #fff;
   border-radius: 40px;
   padding: 30px;
@@ -197,17 +196,15 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 10px; /* Ok ve metin arasındaki boşluk */
-  
-  /* Boyutlandırma - Sabit genişliği kaldırdık */
+  gap: 10px; 
   padding: 10px 24px;
   margin-bottom: 30px;
   
   /* Stil */
-  background: rgba(255, 227, 0, 0.05); /* Çok hafif sarı şeffaf zemin */
-  color: #FFE300; /* Star Wars sarısı */
+  background: rgba(255, 227, 0, 0.05); 
+  color: #FFE300; 
   border: 1px solid #FFE300;
-  border-radius: 8px; /* Modern, hafif kavisli köşeler */
+  border-radius: 8px; 
   
   /* Font */
   font-size: 0.9rem;
@@ -227,7 +224,7 @@ body {
   background: #FFE300;
   color: #000;
   box-shadow: 0 0 20px rgba(255, 227, 0, 0.4);
-  transform: translateX(-5px); /* Hafif sola kayma efekti */
+  transform: translateX(-5px); 
 }
 
 /* Tıklama (Active) Efekti */
